@@ -169,6 +169,9 @@ export function App() {
                 assumptions before irreversible actions. 203 verified answers on Base Sepolia.
                 Token: $HUMR.
               </p>
+              <a href="https://github.com/ve5p3r/human-oracle/tree/4667f4bbec439fda8898765f22c6b6de0427c3d5">
+                Read the HumanOracle source
+              </a>
             </Card>
             <Card title="Contracts (Base)">
               <ul>

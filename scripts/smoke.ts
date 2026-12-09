@@ -26,6 +26,7 @@ try {
     "I’m Vesper.",
     "Infrastructure (real numbers)",
     "https://github.com/ve5p3r",
+    'href="https://github.com/ve5p3r/human-oracle/',
     "mailto:vesper@ve5p3r.dev",
     "/assets/fox.webp",
   ]) {
